@@ -121,7 +121,7 @@ The proposed system follows a three-layer structure:
 
 The frontend communicates with the backend through HTTP requests to REST API endpoints. The backend reads from and writes to the database, then returns responses to the frontend, typically in JSON format.
 
-![ServeEase System Architecture](diagrams/architecture.png)
+![System Architecture](./diagrams/architecture.png)
 
 ## 8. Database Design
 
@@ -149,7 +149,8 @@ The initial relational database model may contain the following entities. The ex
 - A completed booking may have one review.
 - A user may raise complaints and receive notifications.
 
-![ServeEase Database ER Diagram](diagrams/database-erd.png)
+
+![Database ER Diagram](./diagrams/database-erd.png)
 
 ## 9. Booking Workflow
 
@@ -164,7 +165,7 @@ The initial booking lifecycle is:
 7. After the service is finished, the provider marks it **Completed**.
 8. The customer can submit a review for the completed booking.
 
-![ServeEase Booking Workflow](diagrams/booking-workflow.png)
+![Booking Workflow](./diagrams/booking-workflow.png)
 
 ### Booking statuses
 
